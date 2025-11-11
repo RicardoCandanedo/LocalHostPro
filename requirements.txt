@@ -1,0 +1,10 @@
+tkinter
+pillow
+requests
+pyopenssl
+cryptography
+threading
+socket
+json
+time
+uuid

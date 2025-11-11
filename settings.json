@@ -1,0 +1,9 @@
+{
+    "version": "1.0.0",
+    "local_server_port": 8080,
+    "relay_server_host": "tu-vps.com",
+    "relay_server_port": 8080,
+    "default_subdomain": "mi-tunel",
+    "auto_start": false,
+    "enable_ssl": true
+}
